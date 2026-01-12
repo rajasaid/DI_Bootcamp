@@ -1,0 +1,20 @@
+URL: https://github.com/rajasaid/DI_Bootcamp/blob/main/week10/day2/agentic_rag.ipynb
+suggestions for improvement:
+- Consider adding error handling (e.g., try-except blocks) to the functions, especially for API calls (Tavily, Groq) and JSON parsing, to prevent the application from crashing.
+- Include more detailed comments to explain complex logic, particularly in the `decide_tools` and `synthesize` functions.  Elaborate on the prompt engineering strategies.
+- Implement logging using the `logging` module for debugging and monitoring purposes.  This would be especially helpful in a deployed environment.
+- Consider adding input validation to the `agentic_rag` function to ensure the question is not empty or malformed.
+Correctness: 100%
+-----
+URL: https://github.com/rajasaid/DI_Bootcamp/blob/main/week10/day2/agentic_rag.py
+suggestions for improvement:
+- Consider adding error handling or retries for API calls (Groq, Tavily) to improve robustness.
+- The tool usage decision could be made more robust, possibly by using a more sophisticated LLM prompt or a dedicated classification model.
+Correctness: 90%
+-----
+URL: https://github.com/rajasaid/DI_Bootcamp/blob/main/week10/day2/app.py
+suggestions for improvement:
+- The provided `app.py` includes calls to `AgenticRAG` and `AgenticRAGConfig`, which are not part of the provided context and thus should be removed or replaced by simulated responses in order to make the code runnable and evaluate its adherence to the prompt.
+- Replace the simulated response in the initial version of the `app.py` with a call to the actual agent pipeline defined in `agentic_rag.ipynb` once the `agentic_rag.ipynb` is implemented. Ensure proper error handling and logging.
+Correctness: 0%
+-----
